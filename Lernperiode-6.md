@@ -81,12 +81,27 @@ Heute habe ich praktisch nur an HTML gearbeitet. ICh habe es sehr unterschätzt 
 (Heute habe ich... (50-100 Wörter))
 Heute habe ich die HTML-Seite mit allen Daten des Checks verbunden, was etwa eine Stunde dauerte, ich bin aber noch nicht fertig. Danach habe ich die Seite in rund zwei Stunden fertig gestaltet und gebaut, jedoch muss ich die platzhalter für die Daten noch machen. Zum Schluss habe ich im HTB-Linux-Kurs weitergearbeitet und zwei Flags geholt.
 
-### Planung 27.11.2026
+### Planung 4.12.2026
 3 bis 5 klar messbare Arbeitspakete.
 
-- [ ] Die HTML Seite mir dem Rest der Daten verbinden ca. 2h
-- [ ] Alle PLatzghalter in dem HTML mit den Verbundenen Daten füllen. ca 1h.
-- [ ] Linux YT video fertig schauen ca. 12 min und in HTB weiterarbeiten 1 Flag ca. 45 min
+- [x] Die HTML Seite mir dem Rest der Daten verbinden ca. 2h
+- [x] Alle PLatzghalter in dem HTML mit den Verbundenen Daten füllen. ca 1h.
+- [x] Linux YT video fertig schauen ca. 12 min und in HTB weiterarbeiten 1 Flag ca. 45 min
+
+(Heute habe ich... (50-100 Wörter))
+Ich habe heute die HTML seite mit allen daten verbunden bzw. Claude hat es  gemacht. Es war sehhr schwer und ich werde es als mein neues Ziel nehmen das zu lernen. Ansonten habe ich das YT video fertig geschaut und in HTB weitergearbeitet und meine Ziele erreicht.
+
+
+### Planung 11.12.2026
+3 bis 5 klar messbare Arbeitspakete.
+
+- [ ] YT video zu Powershell skript transfer schauen
+- [ ] HTB Linux Kurs 3  Flags submitten.
+- [ ] Kleines Skript versuchen zu transferen.
+
+(Heute habe ich... (50-100 Wörter))
+
+
 
 ## Lernperiode Reflexion
 (In dieser Lernperiode habe ich... (100-150 Wörter))

@@ -37,8 +37,10 @@ HTB Boxen die Abgeschlossen sind. Eine Funktionierende Powershell Automation bzw
 (Heute habe ich... (50-100 Wörter))
 Ich habe meine LP ausgefüllt und vorbereitet. ALs IDee für Powershell bin ich auf ein Health Checker für den LapTop gekommen. Er sollte wichtige sachen wie z.b noch nicht ausgeführte Updates oder Passwörter usw. checken und mir einen Bericht schicken. Ansonsten habe ich auf HTB ein bischen an einem Linux kurs gerbeitetö.
 
- 
- 
+
+
+
+
 ### Planung 30.10.2026
 3 bis 5 klar messbare Arbeitspakete.
 
@@ -99,10 +101,23 @@ Ich habe heute die HTML seite mit allen daten verbunden bzw. Claude hat es  gema
 - [x] YT video zu Powershell skript transfer schauen
 - [x] HTB Linux Kurs 3  Flags submitten.
 - [x] Kleines Skript versuchen zu transferen.
-
+   
 (Heute habe ich... (50-100 Wörter))
-Heute habe ich ein YouTube-Video zum Transferieren von PowerShell-Skripten geschaut und danach selbst ein kleines Skript transferiert. Im HTB-Linux-Kurs habe ich drei Flags submitted. Damit habe ich alle meine Ziele erreicht.
 
+Heute habe ich ein YouTube-Video zum Transferieren von PowerShell-Skripten geschaut und danach selbst ein kleines Skript transferiert. Im HTB-Linux-Kurs habe ich drei Flags submitted. Damit habe ich alle meine Ziele erreicht. 
+
+
+
+
+### Planung 18.12.2026
+3 bis 5 klar messbare Arbeitspakete.
+
+- [ ] HTB Linux Kurs fertig machen ca. 1.3h 
+- [ ] HTB Box anfangen 4 answers finden ca. 1h
+- [ ] AUf ein USB Stick Linux Distributionen machen und dual boot instalieren ca. 1h
+- [ ] Advent ofn Code machen 30 min ca.
+   
+(Heute habe ich... (50-100 Wörter))
 
 
 ## Lernperiode Reflexion

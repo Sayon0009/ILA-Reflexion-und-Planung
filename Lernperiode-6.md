@@ -96,11 +96,12 @@ Ich habe heute die HTML seite mit allen daten verbunden bzw. Claude hat es  gema
 ### Planung 11.12.2026
 3 bis 5 klar messbare Arbeitspakete.
 
-- [ ] YT video zu Powershell skript transfer schauen
-- [ ] HTB Linux Kurs 3  Flags submitten.
-- [ ] Kleines Skript versuchen zu transferen.
+- [x] YT video zu Powershell skript transfer schauen
+- [x] HTB Linux Kurs 3  Flags submitten.
+- [x] Kleines Skript versuchen zu transferen.
 
 (Heute habe ich... (50-100 Wörter))
+Heute habe ich ein YouTube-Video zum Transferieren von PowerShell-Skripten geschaut und danach selbst ein kleines Skript transferiert. Im HTB-Linux-Kurs habe ich drei Flags submitted. Damit habe ich alle meine Ziele erreicht.
 
 
 

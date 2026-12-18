@@ -112,13 +112,25 @@ Heute habe ich ein YouTube-Video zum Transferieren von PowerShell-Skripten gesch
 ### Planung 18.12.2026
 3 bis 5 klar messbare Arbeitspakete.
 
-- [ ] HTB Linux Kurs fertig machen ca. 1.3h 
-- [ ] HTB Box anfangen 4 answers finden ca. 1h
-- [ ] AUf ein USB Stick Linux Distributionen machen und dual boot instalieren ca. 1h
-- [ ] Advent ofn Code machen 30 min ca.
+- [x] HTB Linux Kurs fertig machen ca. 1.3h 
+- [x] HTB Box anfangen 4 answers finden ca. 1h
+- [x] AUf ein USB Stick Linux Distributionen machen und dual boot instalieren ca. 1h
+- [x] Advent ofn Code machen 30 min ca.
    
 (Heute habe ich... (50-100 Wörter))
+
+Heute habe ich den HTB-Linux-Kurs endlich fertig gemacht, was etwa eineinhalb Stunden gedauert hat. Danach habe ich eine neue HTB-Box angefangen und die ersten vier Antworten gefunden. Ausserdem habe ich Linux-Distributionen auf einen USB-Stick gemacht und auf meinem Laptop einen Dual Boot installiert, damit ich Linux jetzt auch direkt auf meinem eigenen Gerät üben kann. Zum Schluss habe ich noch etwa eine halbe Stunde Advent of Code gemacht. Damit habe ich alle meine Ziele für den letzten Tag erreicht.
 
 
 ## Lernperiode Reflexion
 (In dieser Lernperiode habe ich... (100-150 Wörter))
+
+In dieser Lernperiode habe ich endlich ein Projekt angefangen und auch abgeschlossen. Mein PowerShell-Health-Checker prüft meinen Laptop und zeigt die Resultate auf einer HTML-Seite an, die bei jedem PC-Start aufpoppt. Dabei habe ich viel über PowerShell und die Aufgabenplanung gelernt. Unterschätzt habe ich, wie schwierig es ist, die Daten ins HTML zu bringen. Diesen Teil hat grösstenteils die KI gemacht, darum will ich das als nächstes selbst lernen. Nebenbei habe ich jede Woche in HTB gearbeitet und den Linux-Kurs abgeschlossen. Nächste LP will ich realistischer planen und weniger von der KI abhängig sein.
+
+
+
+
+
+
+
+  
